@@ -3,37 +3,30 @@
   <img src="./assets/hero-banner.svg" width="100%" alt="Jojin John" />
 </div>
 
-<!-- Animated Typing Tagline -->
-<div align="center">
-  <a href="https://www.jojinjohn.me/">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=2800&pause=1000&color=818CF8&center=true&vCenter=true&width=720&lines=AI-Native+Vibe+Coder+%26+Software+Engineer;Building+Full-Stack+Web%2C+Native+Apps+%26+Systems;Cybersecurity+Researcher+%E2%80%A2+%E2%82%AC900%2B+Bug+Bounties;10%2B+Vulnerability+Reports+%E2%80%A2+CVSS+9.6+IDOR+%26+ATO;BCA+Student+%40+ELIMS+College+%E2%80%A2+Thrissur%2C+Kerala" alt="Typing Tagline" />
-  </a>
-</div>
-
 <br />
 
-<!-- Social & Contact Bar -->
+<!-- Clean Social & Contact Row -->
 <div align="center">
   <a href="https://www.jojinjohn.me/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-www.jojinjohn.me-0d111a?style=for-the-badge&logo=googlechrome&logoColor=818cf8" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-18181b?style=for-the-badge&logo=googlechrome&logoColor=f59e0b" alt="Portfolio" />
   </a>
   <a href="mailto:jojinn1709@gmail.com">
-    <img src="https://img.shields.io/badge/Email-jojinn1709%40gmail.com-0d111a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-18181b?style=for-the-badge&logo=gmail&logoColor=fbbf24" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/jojin-john" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-jojin--john-0d111a?style=for-the-badge&logo=linkedin&logoColor=818cf8" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-18181b?style=for-the-badge&logo=linkedin&logoColor=e4e4e7" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/mr_jojin_inx" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-mr__jojin__inx-0d111a?style=for-the-badge&logo=instagram&logoColor=f472b6" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-18181b?style=for-the-badge&logo=instagram&logoColor=e4e4e7" alt="Instagram" />
   </a>
   <a href="https://x.com/jojin_1709" target="_blank">
-    <img src="https://img.shields.io/badge/X-jojin__1709-0d111a?style=for-the-badge&logo=x&logoColor=e2e8f0" alt="X" />
+    <img src="https://img.shields.io/badge/X-18181b?style=for-the-badge&logo=x&logoColor=e4e4e7" alt="X" />
   </a>
   <a href="https://www.youtube.com/@404secure" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-404Secure-0d111a?style=for-the-badge&logo=youtube&logoColor=ef4444" alt="YouTube" />
+    <img src="https://img.shields.io/badge/404Secure-18181b?style=for-the-badge&logo=youtube&logoColor=f59e0b" alt="YouTube" />
   </a>
-  <img src="https://img.shields.io/badge/Discord-jojin1983-0d111a?style=for-the-badge&logo=discord&logoColor=818cf8" alt="Discord" />
-  <img src="https://komarev.com/ghpvc/?username=jojin1709&color=6366f1&style=for-the-badge&label=VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/jojin1983-18181b?style=for-the-badge&logo=discord&logoColor=e4e4e7" alt="Discord" />
+  <img src="https://komarev.com/ghpvc/?username=jojin1709&color=f59e0b&labelColor=18181b&style=for-the-badge&label=VIEWS" alt="Profile Views" />
 </div>
 
 <br />
@@ -81,12 +74,12 @@ I build practical, secure, and scalable software from idea to production — des
 
 **AI Engineering & Security Research**
 <br /><br />
-<img src="https://img.shields.io/badge/Claude_AI-0d111a?style=for-the-badge&logo=anthropic&logoColor=a5b4fc" alt="Claude AI" />
-<img src="https://img.shields.io/badge/LLM_Agents-0d111a?style=for-the-badge&logo=openai&logoColor=38bdf8" alt="LLM Agents" />
-<img src="https://img.shields.io/badge/Burp_Suite-0d111a?style=for-the-badge&logo=burpsuite&logoColor=f59e0b" alt="Burp Suite" />
-<img src="https://img.shields.io/badge/OWASP_Top_10-0d111a?style=for-the-badge&logo=owasp&logoColor=818cf8" alt="OWASP" />
-<img src="https://img.shields.io/badge/Kali_Linux-0d111a?style=for-the-badge&logo=kalilinux&logoColor=38bdf8" alt="Kali Linux" />
-<img src="https://img.shields.io/badge/YesWeHack-0d111a?style=for-the-badge&logo=hackthebox&logoColor=c4b5fd" alt="YesWeHack" />
+<img src="https://img.shields.io/badge/Claude_AI-18181b?style=for-the-badge&logo=anthropic&logoColor=f59e0b" alt="Claude AI" />
+<img src="https://img.shields.io/badge/LLM_Agents-18181b?style=for-the-badge&logo=openai&logoColor=fbbf24" alt="LLM Agents" />
+<img src="https://img.shields.io/badge/Burp_Suite-18181b?style=for-the-badge&logo=burpsuite&logoColor=f59e0b" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/OWASP_Top_10-18181b?style=for-the-badge&logo=owasp&logoColor=e4e4e7" alt="OWASP" />
+<img src="https://img.shields.io/badge/Kali_Linux-18181b?style=for-the-badge&logo=kalilinux&logoColor=e4e4e7" alt="Kali Linux" />
+<img src="https://img.shields.io/badge/YesWeHack-18181b?style=for-the-badge&logo=hackthebox&logoColor=f59e0b" alt="YesWeHack" />
 
 </div>
 
@@ -148,18 +141,18 @@ I build practical, secure, and scalable software from idea to production — des
 <br />
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=jojin1709&theme=tokyonight&hide_border=true&background=0D111A&ring=6366F1&fire=38BDF8&currStreakLabel=818CF8&sideLabels=CBD5E1&dates=64748B" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=jojin1709&theme=dark&hide_border=true&background=111114&ring=F59E0B&fire=FBBF24&currStreakLabel=F59E0B&sideLabels=E4E4E7&dates=71717A" alt="GitHub Streak" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jojin1709&bg_color=0d111a&color=818cf8&line=6366f1&point=38bdf8&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+  <img src="./assets/snake-dark.svg" width="100%" alt="Contribution Snake" />
 </div>
 
 <br />
 
 <!-- Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:312e81,100:6366f1&height=110&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,60:18181b,100:f59e0b&height=100&section=footer" width="100%" alt="Footer" />
 </div>

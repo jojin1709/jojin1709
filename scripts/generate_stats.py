@@ -34,37 +34,31 @@ def fetch_all_repos():
 
 def render_stats_svg(public_repos: int, total_stars: int, total_forks: int, followers: int) -> str:
     return f"""<svg width="435" height="175" viewBox="0 0 435 175" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="sBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.55" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.45" />
-    </linearGradient>
-  </defs>
-  <rect x="1.5" y="1.5" width="432" height="172" rx="14" fill="#0d111a" stroke="url(#sBorder)" stroke-width="1.4" />
-  <text x="24" y="34" fill="#a5b4fc" font-family="system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="700">GitHub Overview</text>
-  <circle cx="405" cy="29" r="4" fill="#38bdf8">
-    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+  <rect x="1" y="1" width="433" height="173" rx="12" fill="#111114" stroke="#27272a" stroke-width="1.2" />
+  <text x="24" y="34" fill="#fafafa" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">GitHub Overview</text>
+  <circle cx="406" cy="29" r="4" fill="#f59e0b">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite" />
   </circle>
 
   <g font-family="system-ui, -apple-system, sans-serif" font-size="13.5">
-    <text x="24" y="68" fill="#94a3b8">Public Repositories</text>
-    <text x="410" y="68" text-anchor="end" fill="#f8fafc" font-weight="700">{public_repos}</text>
+    <text x="24" y="68" fill="#a1a1aa">Public Repositories</text>
+    <text x="410" y="68" text-anchor="end" fill="#fafafa" font-weight="700">{public_repos}</text>
 
-    <text x="24" y="96" fill="#94a3b8">Total Stars Earned</text>
+    <text x="24" y="96" fill="#a1a1aa">Total Stars Earned</text>
     <text x="410" y="96" text-anchor="end" fill="#fbbf24" font-weight="700">{total_stars}</text>
 
-    <text x="24" y="124" fill="#94a3b8">Total Forks</text>
-    <text x="410" y="124" text-anchor="end" fill="#38bdf8" font-weight="700">{total_forks}</text>
+    <text x="24" y="124" fill="#a1a1aa">Total Forks</text>
+    <text x="410" y="124" text-anchor="end" fill="#f59e0b" font-weight="700">{total_forks}</text>
 
-    <text x="24" y="152" fill="#94a3b8">Followers</text>
-    <text x="410" y="152" text-anchor="end" fill="#c4b5fd" font-weight="700">{followers}</text>
+    <text x="24" y="152" fill="#a1a1aa">Followers</text>
+    <text x="410" y="152" text-anchor="end" fill="#e4e4e7" font-weight="700">{followers}</text>
   </g>
 </svg>
 """
 
 
 def render_langs_svg(top_langs: list[tuple[str, int]]) -> str:
-    colors = ["#6366f1", "#38bdf8", "#8b5cf6", "#ec4899", "#f59e0b"]
+    colors = ["#f59e0b", "#fbbf24", "#e4e4e7", "#a1a1aa", "#71717a", "#52525b"]
     total = sum(count for _, count in top_langs) or 1
     bars = []
     legend = []
@@ -74,7 +68,7 @@ def render_langs_svg(top_langs: list[tuple[str, int]]) -> str:
         pct = (count / total) * 100
         seg_w = max(8, (count / total) * bar_width)
         color = colors[idx % len(colors)]
-        bars.append(f'<rect x="{x_offset:.1f}" y="54" width="{seg_w:.1f}" height="10" rx="3" fill="{color}" />')
+        bars.append(f'<rect x="{x_offset:.1f}" y="54" width="{seg_w:.1f}" height="8" rx="3" fill="{color}" />')
         x_offset += seg_w
 
         col = idx % 2
@@ -82,19 +76,13 @@ def render_langs_svg(top_langs: list[tuple[str, int]]) -> str:
         lx = 24 + col * 200
         ly = 92 + row * 28
         legend.append(
-            f'<circle cx="{lx + 5}" cy="{ly - 4}" r="4.5" fill="{color}" />'
-            f'<text x="{lx + 16}" y="{ly}" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">{lang} <tspan fill="#94a3b8">({pct:.1f}%)</tspan></text>'
+            f'<circle cx="{lx + 4}" cy="{ly - 4}" r="4" fill="{color}" />'
+            f'<text x="{lx + 15}" y="{ly}" fill="#e4e4e7" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">{lang} <tspan fill="#71717a">({pct:.1f}%)</tspan></text>'
         )
 
     return f"""<svg width="435" height="175" viewBox="0 0 435 175" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="lBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.55" />
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.45" />
-    </linearGradient>
-  </defs>
-  <rect x="1.5" y="1.5" width="432" height="172" rx="14" fill="#0d111a" stroke="url(#lBorder)" stroke-width="1.4" />
-  <text x="24" y="34" fill="#c4b5fd" font-family="system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="700">Most Used Languages</text>
+  <rect x="1" y="1" width="433" height="173" rx="12" fill="#111114" stroke="#27272a" stroke-width="1.2" />
+  <text x="24" y="34" fill="#fafafa" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Most Used Languages</text>
   {''.join(bars)}
   {''.join(legend)}
 </svg>

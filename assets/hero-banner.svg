@@ -1,83 +1,82 @@
-<svg width="900" height="240" viewBox="0 0 900 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#09090b" />
-      <stop offset="55%" stop-color="#0f172a" />
-      <stop offset="100%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#121216" />
     </linearGradient>
-    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" />
-      <stop offset="55%" stop-color="#c7d2fe" />
-      <stop offset="100%" stop-color="#818cf8" />
+    <linearGradient id="amberLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0" />
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.6" />
-      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.4" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.6" />
-    </linearGradient>
-    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#818cf8" stop-opacity="0" />
-      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
-    </linearGradient>
-    <clipPath id="cardClip">
-      <rect x="1.5" y="1.5" width="897" height="237" rx="18" />
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="48" />
+    </filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity="0.06" />
+    </pattern>
+    <clipPath id="clip">
+      <rect x="1" y="1" width="898" height="228" rx="16" />
     </clipPath>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <rect width="900" height="240" rx="18" fill="url(#bgGrad)" />
+  <g clip-path="url(#clip)">
+    <rect width="900" height="230" rx="16" fill="url(#bg)" />
+    <rect width="900" height="230" fill="url(#dots)" />
 
-    <!-- Soft Ambient Glows -->
-    <circle cx="150" cy="30" r="170" fill="#6366f1" fill-opacity="0.12" />
-    <circle cx="760" cy="210" r="190" fill="#38bdf8" fill-opacity="0.10" />
+    <!-- Soft Blurred Atmospheric Glow -->
+    <circle cx="760" cy="40" r="120" fill="#f59e0b" fill-opacity="0.14" filter="url(#softGlow)" />
+    <circle cx="120" cy="210" r="110" fill="#fbbf24" fill-opacity="0.07" filter="url(#softGlow)" />
 
-    <!-- Subtle Animated Light Sweep -->
-    <rect x="-300" y="0" width="300" height="240" fill="url(#shimmerGrad)">
-      <animate attributeName="x" values="-300;950;-300" dur="7s" repeatCount="indefinite" />
-    </rect>
-
-    <!-- Status Badge -->
-    <g transform="translate(44, 34)">
-      <rect width="290" height="28" rx="14" fill="#1e1b4b" fill-opacity="0.7" stroke="#6366f1" stroke-opacity="0.45" stroke-width="1" />
-      <circle cx="18" cy="14" r="4" fill="#38bdf8">
-        <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+    <!-- Right-side Minimal Architectural Rings -->
+    <g transform="translate(760, 115)" opacity="0.28">
+      <circle r="78" stroke="#f59e0b" stroke-width="1" stroke-dasharray="6 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite" />
       </circle>
-      <text x="32" y="18.5" fill="#e0e7ff" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.6">
-        AI-NATIVE ENGINEER &amp; RESEARCHER
-      </text>
+      <circle r="54" stroke="#e4e4e7" stroke-width="1" stroke-dasharray="3 8">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite" />
+      </circle>
+      <circle r="5" fill="#f59e0b" />
     </g>
 
-    <!-- Location Pill -->
-    <g transform="translate(672, 34)">
-      <rect width="184" height="28" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1" />
-      <text x="92" y="18.5" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500">
-        Thrissur, Kerala, India
+    <!-- Top Status Row -->
+    <g transform="translate(44, 34)">
+      <rect width="232" height="26" rx="13" fill="#18181b" stroke="#27272a" stroke-width="1" />
+      <circle cx="16" cy="13" r="3.5" fill="#f59e0b">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <text x="28" y="17" fill="#d4d4d8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="600" letter-spacing="0.7">
+        OPEN TO WORK &amp; RESEARCH
       </text>
     </g>
 
     <!-- Main Name -->
-    <text x="44" y="124" fill="url(#titleGrad)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.5">
+    <text x="44" y="116" fill="#fafafa" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="50" font-weight="800" letter-spacing="-1">
       Jojin John
     </text>
 
     <!-- Subtitle -->
-    <text x="46" y="158" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="400">
-      AI-Native Vibe Coder  •  Software Engineer  •  Cybersecurity Researcher
+    <text x="46" y="148" fill="#a1a1aa" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="400">
+      AI-Native Software Engineer  •  Cybersecurity Researcher  •  Thrissur, India
     </text>
 
-    <!-- Highlight Pills -->
-    <g transform="translate(46, 184)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600">
-      <rect x="0" y="0" width="166" height="28" rx="8" fill="#6366f1" fill-opacity="0.16" stroke="#6366f1" stroke-opacity="0.4" />
-      <text x="83" y="18.5" text-anchor="middle" fill="#a5b4fc">Web • Apps • Systems</text>
+    <!-- Clean Inline Metrics -->
+    <g transform="translate(46, 176)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="154" height="26" rx="6" fill="#18181b" stroke="#27272a" />
+      <text x="77" y="17" text-anchor="middle" fill="#fbbf24">€900+ Bug Bounties</text>
 
-      <rect x="178" y="0" width="162" height="28" rx="8" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.38" />
-      <text x="259" y="18.5" text-anchor="middle" fill="#7dd3fc">€900+ Bug Bounties</text>
+      <rect x="164" y="0" width="166" height="26" rx="6" fill="#18181b" stroke="#27272a" />
+      <text x="247" y="17" text-anchor="middle" fill="#e4e4e7">CVSS 9.6 IDOR &amp; ATO</text>
 
-      <rect x="352" y="0" width="176" height="28" rx="8" fill="#8b5cf6" fill-opacity="0.16" stroke="#8b5cf6" stroke-opacity="0.4" />
-      <text x="440" y="18.5" text-anchor="middle" fill="#c4b5fd">CVSS 9.6 IDOR &amp; ATO</text>
+      <rect x="340" y="0" width="174" height="26" rx="6" fill="#18181b" stroke="#27272a" />
+      <text x="427" y="17" text-anchor="middle" fill="#e4e4e7">Web • Apps • Systems</text>
     </g>
+
+    <!-- Bottom Animated Accent Line -->
+    <rect x="-250" y="227" width="250" height="2" fill="url(#amberLine)">
+      <animate attributeName="x" values="-250;900;-250" dur="6s" repeatCount="indefinite" />
+    </rect>
   </g>
 
-  <rect x="1.5" y="1.5" width="897" height="237" rx="18" stroke="url(#borderGrad)" stroke-width="1.5" />
+  <rect x="1" y="1" width="898" height="228" rx="16" stroke="#27272a" stroke-width="1.2" />
 </svg>
