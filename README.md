@@ -50,7 +50,7 @@ I build practical, secure, and scalable software from idea to production — des
 | Role | Organization | Period | Location | Focus & Impact |
 | :--- | :--- | :--- | :--- | :--- |
 | **Cybersecurity Intern** | Tinos Software & Security Solutions LLP *(MetaLearners)* | `Nov 2026 – Present` | Kakkanad, Kochi | Hands-on pentesting, network enumeration, vulnerability exploitation, privilege escalation, and structured VAPT remediation reports |
-| **Independent Security Researcher** | YesWeHack *(Bug Bounty)* | `Mar 2025 – Present` | Remote | Web & API security, Business Logic (`CWE-840`), IDOR & ATO chains — **€900+ bounties**, **10+ valid reports**, up to **CVSS 9.6** |
+| **Independent Security Researcher** | YesWeHack *(Bug Bounty)* | `Mar 2025 – Present` | Remote | Web & API security, Business Logic (`CWE-840`), IDOR & ATO chains — **€1,900+ bounties**, **10+ valid reports**, up to **CVSS 9.6** |
 | **Full Stack Developer Intern** | Luminar Technolab *(MERN Stack)* | `Apr 2026 – May 2026` | Kakkanad, Kochi | Responsive web apps, Node.js & Express.js backends, HTTP/HTTPS client-server architecture, Git & GitHub collaboration |
 | **Google Cloud Arcade Facilitator'25** | Google Cloud Skills Boost | `Apr 2025 – Jul 2025` | India | Mentored peers through GCP labs covering Compute Engine, Kubernetes, Cloud Run, and AI/ML |
 

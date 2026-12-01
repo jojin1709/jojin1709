@@ -63,7 +63,7 @@
     <!-- Clean Inline Metrics -->
     <g transform="translate(46, 176)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600">
       <rect x="0" y="0" width="154" height="26" rx="6" fill="#18181b" stroke="#27272a" />
-      <text x="77" y="17" text-anchor="middle" fill="#fbbf24">€900+ Bug Bounties</text>
+      <text x="77" y="17" text-anchor="middle" fill="#fbbf24">€1,900+ Bug Bounties</text>
 
       <rect x="164" y="0" width="166" height="26" rx="6" fill="#18181b" stroke="#27272a" />
       <text x="247" y="17" text-anchor="middle" fill="#e4e4e7">CVSS 9.6 IDOR &amp; ATO</text>
