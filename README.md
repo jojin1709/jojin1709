@@ -5,7 +5,7 @@
 
 <!-- Animated Typing Tagline -->
 <div align="center">
-  <a href="https://jojinjohn.me">
+  <a href="https://www.jojinjohn.me/">
     <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=2800&pause=1000&color=818CF8&center=true&vCenter=true&width=720&lines=AI-Native+Vibe+Coder+%26+Software+Engineer;Building+Full-Stack+Web%2C+Native+Apps+%26+Systems;Cybersecurity+Researcher+%E2%80%A2+%E2%82%AC900%2B+Bug+Bounties;10%2B+Vulnerability+Reports+%E2%80%A2+CVSS+9.6+IDOR+%26+ATO;BCA+Student+%40+ELIMS+College+%E2%80%A2+Thrissur%2C+Kerala" alt="Typing Tagline" />
   </a>
 </div>
@@ -14,8 +14,8 @@
 
 <!-- Social & Contact Bar -->
 <div align="center">
-  <a href="https://jojinjohn.me" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-jojinjohn.me-0d111a?style=for-the-badge&logo=googlechrome&logoColor=818cf8" alt="Portfolio" />
+  <a href="https://www.jojinjohn.me/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-www.jojinjohn.me-0d111a?style=for-the-badge&logo=googlechrome&logoColor=818cf8" alt="Portfolio" />
   </a>
   <a href="mailto:jojinn1709@gmail.com">
     <img src="https://img.shields.io/badge/Email-jojinn1709%40gmail.com-0d111a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
