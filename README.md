@@ -1,126 +1,122 @@
-<!-- Header Banner -->
+<!-- Hero Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111827,100:00f5d4&height=210&section=header&text=Jojin%20John&fontSize=56&fontColor=00f5d4&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20(MERN)%20%7C%20Ethical%20Hacker%20%7C%20Bug%20Bounty%20Hunter&descAlignY=58&descSize=16&descColor=e2e8f0" width="100%" alt="Jojin John Header" />
+  <img src="./assets/hero-banner.svg" width="100%" alt="Jojin John" />
 </div>
 
-<!-- Dynamic Typing Tagline -->
+<!-- Animated Typing Tagline -->
 <div align="center">
-  <a href="https://jojin-portfolio.netlify.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=00F5D4&center=true&vCenter=true&width=720&lines=Building+Scalable+MERN+%26+PERN+Applications;Breaking+Insecure+Systems+to+Make+Them+Stronger;Bug+Bounty+Hunter+%40+YesWeHack+%7C+Red+Teaming;Cloud+%26+DevOps+Learner+(GCP+%7C+Docker+%7C+CI%2FCD);Creator+%40+404+Secure+on+YouTube" alt="Typing SVG" />
+  <a href="https://jojinjohn.me">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=2800&pause=1000&color=818CF8&center=true&vCenter=true&width=720&lines=AI-Native+Vibe+Coder+%26+Software+Engineer;Building+Full-Stack+Web%2C+Native+Apps+%26+Systems;Cybersecurity+Researcher+%E2%80%A2+%E2%82%AC900%2B+Bug+Bounties;10%2B+Vulnerability+Reports+%E2%80%A2+CVSS+9.6+IDOR+%26+ATO;BCA+Student+%40+ELIMS+College+%E2%80%A2+Thrissur%2C+Kerala" alt="Typing Tagline" />
   </a>
 </div>
 
 <br />
 
-<!-- Unified Social & Contact Bar -->
+<!-- Social & Contact Bar -->
 <div align="center">
-  <a href="https://jojin-portfolio.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00f5d4" alt="Portfolio" />
+  <a href="https://jojinjohn.me" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-jojinjohn.me-0d111a?style=for-the-badge&logo=googlechrome&logoColor=818cf8" alt="Portfolio" />
   </a>
   <a href="mailto:jojinn1709@gmail.com">
-    <img src="https://img.shields.io/badge/Email-jojinn1709%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=00f5d4" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-jojinn1709%40gmail.com-0d111a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/jojin-john-74386b34a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00f5d4" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/jojin-john" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-jojin--john-0d111a?style=for-the-badge&logo=linkedin&logoColor=818cf8" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/mr_jojin_inx" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-mr__jojin__inx-0d111a?style=for-the-badge&logo=instagram&logoColor=f472b6" alt="Instagram" />
   </a>
   <a href="https://x.com/jojin_1709" target="_blank">
-    <img src="https://img.shields.io/badge/X-jojin__1709-0d1117?style=for-the-badge&logo=x&logoColor=00f5d4" alt="Twitter (X)" />
-  </a>
-  <a href="https://www.instagram.com/mr" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=00f5d4" alt="Instagram" />
+    <img src="https://img.shields.io/badge/X-jojin__1709-0d111a?style=for-the-badge&logo=x&logoColor=e2e8f0" alt="X" />
   </a>
   <a href="https://www.youtube.com/@404secure" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-404Secure-0d1117?style=for-the-badge&logo=youtube&logoColor=ff4b5c" alt="YouTube" />
+    <img src="https://img.shields.io/badge/YouTube-404Secure-0d111a?style=for-the-badge&logo=youtube&logoColor=ef4444" alt="YouTube" />
   </a>
-  <img src="https://img.shields.io/badge/Discord-jojin1983-0d1117?style=for-the-badge&logo=discord&logoColor=7289da" alt="Discord" />
-  <img src="https://komarev.com/ghpvc/?username=jojin1709&color=00f5d4&style=for-the-badge&label=VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Discord-jojin1983-0d111a?style=for-the-badge&logo=discord&logoColor=818cf8" alt="Discord" />
+  <img src="https://komarev.com/ghpvc/?username=jojin1709&color=6366f1&style=for-the-badge&label=VIEWS" alt="Profile Views" />
 </div>
 
 <br />
 
 ---
 
-### `>_ whoami`
+### Overview
 
-```json
-{
-  "name": "Jojin John",
-  "handle": "@jojin1709",
-  "location": "Kerala, India",
-  "education": "BCA Student @ University of Calicut",
-  "role": "Security-Focused Full-Stack Developer (MERN / PERN)",
-  "focus": ["Web App Security", "Bug Bounty (YesWeHack)", "SOC Analysis", "Red Teaming", "Cloud & DevSecOps"],
-  "channel": "404 Secure — Cybersecurity YouTube Channel",
-  "status": "Open to Internships & Projects"
-}
-```
+<div align="center">
+  <img src="./assets/about-card.svg" width="100%" alt="Engineering and Security Overview" />
+</div>
+
+<br />
+
+I build practical, secure, and scalable software from idea to production — designing system architecture, integrating AI agents and automation, hardening security, and shipping across web, native, and cloud platforms.
 
 ---
 
-### `🧪 Experience`
+### Experience
 
-| Role | Organization | Period | Key Highlights |
-| :--- | :--- | :--- | :--- |
-| **Independent Security Researcher** | YesWeHack | `Mar 2025 – Present` | Web & API bug bounty hunting, OWASP Top 10, access control testing (Burp Suite, Nmap, FFUF, OSINT) — valid accepted reports |
-| **Full Stack Development Intern** | Codveda Technologies | `Nov 2025 – Dec 2025` | Built REST APIs & MERN apps, authentication, database integration, deployment & optimization |
-| **Cyber Security Intern** | Future Interns | `Nov 2025` | SQLi, XSS & auth bypass testing, SIEM monitoring (Splunk, ELK), built AES-based secure file-sharing system |
-| **Web Development Intern** | CodSoft | `Nov 2025` | Built responsive frontend projects using HTML, CSS, and JavaScript |
-| **Google Cloud Arcade Facilitator'25** | Google Cloud | `Apr 2025 – Jul 2025` | Guided students on GCP labs covering Kubernetes, Cloud Run, and AI/ML |
+| Role | Organization | Period | Location | Focus & Impact |
+| :--- | :--- | :--- | :--- | :--- |
+| **Cybersecurity Intern** | Tinos Software & Security Solutions LLP *(MetaLearners)* | `Nov 2026 – Present` | Kakkanad, Kochi | Hands-on pentesting, network enumeration, vulnerability exploitation, privilege escalation, and structured VAPT remediation reports |
+| **Independent Security Researcher** | YesWeHack *(Bug Bounty)* | `Mar 2025 – Present` | Remote | Web & API security, Business Logic (`CWE-840`), IDOR & ATO chains — **€900+ bounties**, **10+ valid reports**, up to **CVSS 9.6** |
+| **Full Stack Developer Intern** | Luminar Technolab *(MERN Stack)* | `Apr 2026 – May 2026` | Kakkanad, Kochi | Responsive web apps, Node.js & Express.js backends, HTTP/HTTPS client-server architecture, Git & GitHub collaboration |
+| **Google Cloud Arcade Facilitator'25** | Google Cloud Skills Boost | `Apr 2025 – Jul 2025` | India | Mentored peers through GCP labs covering Compute Engine, Kubernetes, Cloud Run, and AI/ML |
 
 ---
 
-### `⚡ Tech Stack & Security Arsenal`
+### Tech Stack & AI Engineering
 
 <div align="center">
 
-#### **Languages & Full-Stack**
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,c,mongodb,express,react,nodejs,nextjs,tailwind,bootstrap&theme=dark" alt="Languages and Full-Stack" />
+**Full-Stack, Systems & Languages**
+<br /><br />
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,cs,dotnet,rust,react,nextjs,nodejs,express,tailwind,mongodb,postgres&theme=dark" alt="Full-Stack and Systems" />
 
 <br /><br />
 
-#### **Cloud, DevOps, Databases & Tools**
-<img src="https://skillicons.dev/icons?i=gcp,docker,jenkins,git,github,mysql,postgres,firebase,linux,kali,vscode,postman,figma&theme=dark" alt="Cloud, DevOps, Databases and Tools" />
+**Cloud, DevOps & Developer Tools**
+<br /><br />
+<img src="https://skillicons.dev/icons?i=docker,githubactions,linux,cloudflare,vercel,gcp,git,github,vscode,postman&theme=dark" alt="Cloud and DevOps" />
 
 <br /><br />
 
-#### **Cybersecurity & Bug Bounty**
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-0d1117?style=for-the-badge&logo=burpsuite&logoColor=ff6633)
-![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-0d1117?style=for-the-badge&logo=owasp&logoColor=00f5d4)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-0d1117?style=for-the-badge&logo=kalilinux&logoColor=557C94)
-![Nmap](https://img.shields.io/badge/Nmap-0d1117?style=for-the-badge&logo=linux&logoColor=00f5d4)
-![FFUF](https://img.shields.io/badge/FFUF-0d1117?style=for-the-badge&logo=gnubash&logoColor=00f5d4)
-![OSINT](https://img.shields.io/badge/OSINT_Tools-0d1117?style=for-the-badge&logo=searxng&logoColor=00f5d4)
-![YesWeHack](https://img.shields.io/badge/YesWeHack-0d1117?style=for-the-badge&logo=hackthebox&logoColor=00f5d4)
+**AI Engineering & Security Research**
+<br /><br />
+<img src="https://img.shields.io/badge/Claude_AI-0d111a?style=for-the-badge&logo=anthropic&logoColor=a5b4fc" alt="Claude AI" />
+<img src="https://img.shields.io/badge/LLM_Agents-0d111a?style=for-the-badge&logo=openai&logoColor=38bdf8" alt="LLM Agents" />
+<img src="https://img.shields.io/badge/Burp_Suite-0d111a?style=for-the-badge&logo=burpsuite&logoColor=f59e0b" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/OWASP_Top_10-0d111a?style=for-the-badge&logo=owasp&logoColor=818cf8" alt="OWASP" />
+<img src="https://img.shields.io/badge/Kali_Linux-0d111a?style=for-the-badge&logo=kalilinux&logoColor=38bdf8" alt="Kali Linux" />
+<img src="https://img.shields.io/badge/YesWeHack-0d111a?style=for-the-badge&logo=hackthebox&logoColor=c4b5fd" alt="YesWeHack" />
 
 </div>
 
 ---
 
-### `🛠️ Featured Projects`
+### Featured Projects
 
 <div align="center">
   <table>
     <tr>
       <td width="50%">
         <a href="https://github.com/jojin1709/CyvoraX-Suite">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=jojin1709&repo=CyvoraX-Suite&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=00f5d4&text_color=c9d1d9" width="100%" alt="CyvoraX-Suite" />
+          <img src="./assets/card-cyvorax.svg" width="100%" alt="CyvoraX-Suite" />
         </a>
       </td>
       <td width="50%">
         <a href="https://github.com/jojin1709/DroidHawk">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=jojin1709&repo=DroidHawk&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=00f5d4&text_color=c9d1d9" width="100%" alt="DroidHawk" />
+          <img src="./assets/card-droidhawk.svg" width="100%" alt="DroidHawk" />
         </a>
       </td>
     </tr>
     <tr>
       <td width="50%">
         <a href="https://github.com/jojin1709/403-bypass">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=jojin1709&repo=403-bypass&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=00f5d4&text_color=c9d1d9" width="100%" alt="403-bypass" />
+          <img src="./assets/card-403bypass.svg" width="100%" alt="403-bypass" />
         </a>
       </td>
       <td width="50%">
         <a href="https://github.com/jojin1709/EdgeReveal">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=jojin1709&repo=EdgeReveal&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=00f5d4&text_color=c9d1d9" width="100%" alt="EdgeReveal" />
+          <img src="./assets/card-edgereveal.svg" width="100%" alt="EdgeReveal" />
         </a>
       </td>
     </tr>
@@ -129,46 +125,41 @@
 
 ---
 
-### `🎓 Certifications`
+### Education & Certifications
 
-| Certification | Domain |
-| :--- | :--- |
-| **Certified Red Team Operations Management (CRTOM)** | Red Teaming & Adversary Operations |
-| **Certified Phishing Prevention Specialist (CPPS)** | Social Engineering & Phishing Defense |
-| **Advent of Cyber 2023** | Practical Cybersecurity Challenges |
-| **Cybersecurity Fundamentals** | Core Security Principles & Networking |
-| **AI Aware Badge** | Artificial Intelligence Foundations |
+| Credential | Issuer / Institution | Details |
+| :--- | :--- | :--- |
+| **BCA, Computer Science** | ELIMS College of Arts and Science | `2024 – 2028` |
+| **Certified Red Team Operations Management (CRTOM)** | Red Team Ops | Adversary Operations & Red Teaming |
+| **Certified Phishing Prevention Specialist (CPPS)** | Security Certification | Social Engineering & Phishing Defense |
+| **Advent of Cyber 2023 Certificate** | TryHackMe | Practical Cybersecurity Challenges |
+| **AI Aware Badge** | AI For All | Artificial Intelligence Foundations |
+| **ChatGPT AI QuizOff** | AI QuizOff | Certificate of Participation |
 
 ---
 
-### `📊 GitHub Analytics`
+### GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jojin1709&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=00f5d4&text_color=c9d1d9&count_private=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jojin1709&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&text_color=c9d1d9&langs_count=8" height="165" alt="Top Languages" />
+  <img src="./assets/github-stats.svg" width="49%" alt="GitHub Overview" />
+  <img src="./assets/top-langs.svg" width="49%" alt="Most Used Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=jojin1709&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=00F5D4&currStreakLabel=00F5D4&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=jojin1709&theme=tokyonight&hide_border=true&background=0D111A&ring=6366F1&fire=38BDF8&currStreakLabel=818CF8&sideLabels=CBD5E1&dates=64748B" alt="GitHub Streak" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jojin1709&bg_color=0d1117&color=00f5d4&line=00f5d4&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jojin1709&bg_color=0d111a&color=818cf8&line=6366f1&point=38bdf8&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 </div>
 
 <br />
 
+<!-- Footer -->
 <div align="center">
-  <a href="https://github.com/jojin1709">
-    <img src="https://img.shields.io/badge/Follow_For_More_Security_Content-0d1117?style=for-the-badge&logo=github&logoColor=00f5d4" alt="Follow" />
-  </a>
-</div>
-
-<!-- Footer Banner -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111827,100:00f5d4&height=110&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:312e81,100:6366f1&height=110&section=footer" width="100%" alt="Footer" />
 </div>

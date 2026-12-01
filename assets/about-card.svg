@@ -1,0 +1,45 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bentoBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.45" />
+    </linearGradient>
+  </defs>
+
+  <!-- 2x2 Bento Grid -->
+  <!-- Top Left: Full-Stack & Backend -->
+  <rect x="2" y="2" width="440" height="102" rx="14" fill="#0d111a" stroke="url(#bentoBorder)" stroke-width="1.2" />
+  <circle cx="24" cy="26" r="4" fill="#6366f1">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.5s" repeatCount="indefinite" />
+  </circle>
+  <text x="36" y="30" fill="#a5b4fc" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700">Full-Stack &amp; Backend Engineering</text>
+  <text x="22" y="56" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">TypeScript, JavaScript, Python, Java, React, Next.js,</text>
+  <text x="22" y="76" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">Node.js, Express, REST APIs, SQL &amp; NoSQL</text>
+
+  <!-- Top Right: AI Engineering -->
+  <rect x="458" y="2" width="440" height="102" rx="14" fill="#0d111a" stroke="url(#bentoBorder)" stroke-width="1.2" />
+  <circle cx="480" cy="26" r="4" fill="#8b5cf6">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="492" y="30" fill="#c4b5fd" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700">AI-Native Engineering &amp; Agents</text>
+  <text x="478" y="56" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">LLM Applications, AI APIs, Claude AI, AI Agents,</text>
+  <text x="478" y="76" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">Autonomous Workflows, Local Models &amp; Automation</text>
+
+  <!-- Bottom Left: Software & Systems -->
+  <rect x="2" y="116" width="440" height="102" rx="14" fill="#0d111a" stroke="url(#bentoBorder)" stroke-width="1.2" />
+  <circle cx="24" cy="140" r="4" fill="#38bdf8">
+    <animate attributeName="opacity" values="1;0.35;1" dur="3s" repeatCount="indefinite" />
+  </circle>
+  <text x="36" y="144" fill="#7dd3fc" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700">Software, Systems &amp; Cloud</text>
+  <text x="22" y="170" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">C#, .NET, Rust, Native Windows Dev, Virtualization,</text>
+  <text x="22" y="190" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">Docker, GitHub Actions, CI/CD, Cloudflare &amp; Vercel</text>
+
+  <!-- Bottom Right: Security Research -->
+  <rect x="458" y="116" width="440" height="102" rx="14" fill="#0d111a" stroke="url(#bentoBorder)" stroke-width="1.2" />
+  <circle cx="480" cy="140" r="4" fill="#f472b6">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="492" y="144" fill="#f9a8d4" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700">Cybersecurity &amp; Bug Bounty Research</text>
+  <text x="478" y="170" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">10+ Valid Reports • €900+ Bounties • CVSS 9.6 IDOR</text>
+  <text x="478" y="190" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">Web/API Security, Business Logic (CWE-840) &amp; VAPT</text>
+</svg>

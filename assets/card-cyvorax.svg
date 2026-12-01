@@ -1,0 +1,19 @@
+<svg width="430" height="148" viewBox="0 0 430 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.4" />
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="427" height="145" rx="14" fill="#0d111a" stroke="url(#c1)" stroke-width="1.4" />
+  <circle cx="24" cy="28" r="4.5" fill="#818cf8">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="38" y="33" fill="#e0e7ff" font-family="system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="700">CyvoraX-Suite</text>
+  <rect x="326" y="16" width="84" height="22" rx="11" fill="#6366f1" fill-opacity="0.16" stroke="#6366f1" stroke-opacity="0.4" />
+  <text x="368" y="31" text-anchor="middle" fill="#a5b4fc" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600">SECURITY</text>
+  <text x="22" y="64" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="13">Autonomous web security &amp; pentesting workbench</text>
+  <text x="22" y="84" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">with Java 17 + Netty core &amp; 12 polyglot native engines.</text>
+  <circle cx="26" cy="120" r="4.5" fill="#f59e0b" />
+  <text x="38" y="124" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">Java • C/C++ • Go • Rust</text>
+</svg>
