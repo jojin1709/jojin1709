@@ -60,15 +60,21 @@ I build practical, secure, and scalable software from idea to production — des
 
 <div align="center">
 
-**Full-Stack, Systems & Languages**
+**Languages & Systems**
 <br /><br />
-<img src="https://skillicons.dev/icons?i=ts,js,py,java,cs,dotnet,rust,react,nextjs,nodejs,express,tailwind,mongodb,postgres&theme=dark" alt="Full-Stack and Systems" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,py,java,c,cpp,cs,dotnet,go,rust,kotlin,bash&perline=14&theme=dark" alt="Languages and Systems" />
+
+<br /><br />
+
+**Frameworks, Libraries & Databases**
+<br /><br />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,bootstrap,mongodb,postgres,mysql,firebase&perline=10&theme=dark" alt="Frameworks and Databases" />
 
 <br /><br />
 
 **Cloud, DevOps & Developer Tools**
 <br /><br />
-<img src="https://skillicons.dev/icons?i=docker,githubactions,linux,cloudflare,vercel,gcp,git,github,vscode,postman&theme=dark" alt="Cloud and DevOps" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,gcp,cloudflare,vercel,jenkins,githubactions,nginx,linux,kali,git,github,vscode,postman,figma&perline=15&theme=dark" alt="Cloud, DevOps and Tools" />
 
 <br /><br />
 
