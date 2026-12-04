@@ -7,10 +7,10 @@
 
   <g font-family="system-ui, -apple-system, sans-serif" font-size="13.5">
     <text x="24" y="68" fill="#a1a1aa">Public Repositories</text>
-    <text x="410" y="68" text-anchor="end" fill="#fafafa" font-weight="700">135</text>
+    <text x="410" y="68" text-anchor="end" fill="#fafafa" font-weight="700">136</text>
 
     <text x="24" y="96" fill="#a1a1aa">Total Stars Earned</text>
-    <text x="410" y="96" text-anchor="end" fill="#fbbf24" font-weight="700">113</text>
+    <text x="410" y="96" text-anchor="end" fill="#fbbf24" font-weight="700">114</text>
 
     <text x="24" y="124" fill="#a1a1aa">Total Forks</text>
     <text x="410" y="124" text-anchor="end" fill="#f59e0b" font-weight="700">4</text>
